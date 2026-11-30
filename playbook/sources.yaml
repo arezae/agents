@@ -20,10 +20,10 @@ sources:
     last_checked: 2026-11-06
 
   - name: Claude Code releases and changelog
-    url: https://github.com/anthropics/claude-code
+    url: https://code.claude.com/docs/en/changelog
     tier: 1
     cadence: weekly
-    why: Behavior changes that make older token tips stale (verify the CHANGELOG path)
+    why: Behavior changes that make older token tips stale
     last_checked: never
 
   - name: claude.com blog
