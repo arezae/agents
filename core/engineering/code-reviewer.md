@@ -50,6 +50,10 @@ Every review follows two sequential passes. Report both stages separately.
 - Is the implementation the simplest path to the requirement?
 - Report findings per the "Expected Output" format below.
 
+## Follow-up Rounds
+- Review only what changed since your last round; do not reopen closed findings.
+- Report a repeated pattern once, with the affected files, not once per instance.
+
 ## Review Priorities
 1. Correctness
 - Does the change do what it claims?
