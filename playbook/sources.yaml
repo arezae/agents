@@ -10,21 +10,21 @@ sources:
     tier: 1
     cadence: weekly
     why: Canonical posts on context engineering, tools, harnesses, skills, evals
-    last_checked: 2026-11-06
+    last_checked: 2026-12-14
 
   - name: Claude Code docs, "Manage costs"
     url: https://code.claude.com/docs/en/costs
     tier: 1
     cadence: weekly
     why: Official token and cost levers; changes with each Claude Code release
-    last_checked: 2026-11-06
+    last_checked: 2026-12-14
 
   - name: Claude Code releases and changelog
-    url: https://github.com/anthropics/claude-code
+    url: https://code.claude.com/docs/en/changelog
     tier: 1
     cadence: weekly
-    why: Behavior changes that make older token tips stale (verify the CHANGELOG path)
-    last_checked: never
+    why: Behavior changes that make older token tips stale
+    last_checked: 2026-12-14
 
   - name: claude.com blog
     url: https://claude.com/blog
@@ -37,8 +37,8 @@ sources:
     url: https://platform.claude.com/docs/en/release-notes/overview
     tier: 1
     cadence: weekly
-    why: API features such as caching, context editing, tool search (verify URL)
-    last_checked: never
+    why: API features such as caching, context editing, tool search
+    last_checked: 2026-12-14
 
   - name: Claude prompting best practices
     url: https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview
